@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-10-30",
+    "title": "Accelerating computational materials discovery with artificial intelligence and cloud high-performance computing: from large-scale screening to experimental validation",
+    "slug": "2026-10-30-accelerating-computational-materials-discovery-with-artificial-intelligence-and-cloud-high-performance-computing-from-large-scale-screening-to-experimental-validation",
+    "url": "https://www.notion.so/402046396f7e8049b173c7c5235d5872",
+    "category": "Lab Seminar",
+    "presenter": "이희윤",
+    "keywords": [
+      "science",
+      "MLIP"
+    ]
+  },
+  {
     "date": "2026-10-02",
     "title": "Physically-Constrained Mamba-SDE for Remaining Useful Life Prediction under Irregular Observations",
     "slug": "2026-10-02-physically-constrained-mamba-sde-for-remaining-useful-life-prediction-under-irregular-observations",
