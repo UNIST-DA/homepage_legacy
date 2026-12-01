@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-11-20",
+    "title": "Flow Mismatching: Unsupervised Anomaly Detection via Velocity Discrepancies in Flow Matching Models",
+    "slug": "2026-11-20-flow-mismatching-unsupervised-anomaly-detection-via-velocity-discrepancies-in-flow-matching-models",
+    "url": "https://www.notion.so/41e046396f7e800185e4cbcb1fe7a20b",
+    "category": "Lab Seminar",
+    "presenter": "조용진",
+    "keywords": [
+      "UnsupervisedLearning",
+      "Anomaly Detection"
+    ]
+  },
+  {
     "date": "2026-10-30",
     "title": "Accelerating computational materials discovery with artificial intelligence and cloud high-performance computing: from large-scale screening to experimental validation",
     "slug": "2026-10-30-accelerating-computational-materials-discovery-with-artificial-intelligence-and-cloud-high-performance-computing-from-large-scale-screening-to-experimental-validation",
@@ -25,6 +37,15 @@
     ]
   },
   {
+    "date": "2026-09-18",
+    "title": "A neural-embedded discrete choice model: Learning taste representation with strengthened interpretability",
+    "slug": "2026-09-18-a-neural-embedded-discrete-choice-model-learning-taste-representation-with-strengthened-interpretability",
+    "url": "https://www.notion.so/3df046396f7e80dabc8dd57aaf24c9dd",
+    "category": "Paper Review",
+    "presenter": "전병훈",
+    "keywords": []
+  },
+  {
     "date": "2026-09-11",
     "title": "Transformers Can Do Bayesian Inference",
     "slug": "2026-09-11-transformers-can-do-bayesian-inference",
@@ -34,6 +55,19 @@
     "keywords": [
       "Bayesian Inference",
       "foundation model"
+    ]
+  },
+  {
+    "date": "2026-08-26",
+    "title": "SCASRec: A Self-Correcting and Auto-Stopping Model for Generative Route List Recommendation",
+    "slug": "2026-08-26-scasrec-a-self-correcting-and-auto-stopping-model-for-generative-route-list-recommendation",
+    "url": "https://www.notion.so/3c8046396f7e8081bc0ec93922f3552b",
+    "category": "Paper Review",
+    "presenter": "Thien Le",
+    "keywords": [
+      "Recommendation system",
+      "Relevance-diversity",
+      "Attention"
     ]
   },
   {
